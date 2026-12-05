@@ -1,6 +1,6 @@
 {
   "name": ".github",
-  "version": "2.1.2",
+  "version": "2.2.0",
   "private": true,
   "description": "Hosts changesets versioning for this repo and the OpenSpec CLI used to validate openspec/.",
   "scripts": {

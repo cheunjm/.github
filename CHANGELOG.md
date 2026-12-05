@@ -1,5 +1,11 @@
 # .github
 
+## 2.2.0
+
+### Minor Changes
+
+- [#236](https://github.com/arami-works/.github/pull/236) [`0effd1f`](https://github.com/arami-works/.github/commit/0effd1f317c12681290bab46bae167578f232559) Thanks [@cheunjm](https://github.com/cheunjm)! - cd.yml: new `eas_upload` input (default `true`); `false` skips every `eas upload`, so builds reach testers through Firebase only.
+
 ## 2.1.2
 
 ### Patch Changes
